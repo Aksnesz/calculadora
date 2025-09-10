@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { SafeAreaView, StyleSheet, Switch, Text } from 'react-native';
-import { myColors } from '../../styles/Colors';
-import { ThemeContext } from '../../context/ThemeContext';
+import { SafeAreaView, StyleSheet, Switch } from 'react-native';
 import MyKeyboard from '../../components/MyKeyboard';
+import { ThemeContext } from '../../context/ThemeContext';
+import { myColors } from '../../styles/Colors';
 
 
 
